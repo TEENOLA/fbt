@@ -1,6 +1,5 @@
 import { Helmet } from "react-helmet-async";
 import Hero from "@/components/sections/Hero";
-import FeaturedSpecial from "@/components/sections/FeaturedSpecial";
 import ExperienceStrip from "@/components/sections/ExperienceStrip";
 import SignatureMenu from "@/components/sections/SignatureMenu";
 import WhyLoveUs from "@/components/sections/WhyLoveUs";
