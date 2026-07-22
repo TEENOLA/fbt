@@ -8,7 +8,7 @@ export interface GalleryImage {
 export const galleryImages: GalleryImage[] = [
   {
     id: "g1",
-    src: "/src/images/hero/small-chops-cups.jpg",
+    src: "/images/hero/small-chops-cups.jpg",
     alt: "Platter of Nigerian small chops with spring rolls and puff puff",
     tall: true,
   },

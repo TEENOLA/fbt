@@ -46,17 +46,7 @@ export default function Hero() {
               Book Catering
             </a>
           </div>
-          <div className="flex items-center gap-6 flex-wrap">
-            {/* <div className="flex items-center gap-2 bg-white rounded-2xl px-4 py-3 shadow-md">
-              <div className="text-accent flex">
-                ★★★★<span className="opacity-30">★</span>
-              </div>
-              <div className="text-xs leading-tight">
-                <p className="font-bold text-heading">4.0 Rating</p>
-                <p className="text-body">27 Reviews</p>
-              </div>
-            </div> */}
-          </div>
+          <div className="flex items-center gap-6 flex-wrap"></div>
         </Reveal>
 
         <motion.div
@@ -67,22 +57,22 @@ export default function Hero() {
           className="relative h-[440px] sm:h-[520px] md:h-[600px]"
         >
           <img
-            src="/src/images/hero/seafood-platter.jpg"
+            src="/images/hero/seafood-platter.jpg"
             alt="Funky B&T seafood platter with shrimp, rice and vegetables served at an event"
             className="absolute top-0 left-4 w-[62%] rounded-3xl shadow-2xl -rotate-3 object-cover h-[58%] card-lift"
           />
           <img
-            src="/src/images/hero/suya-meat.jpg"
+            src="/images/hero/suya-meat.jpg"
             alt="Chafing dish of grilled suya and peppered meat skewers catered by Funky B&T"
             className="absolute top-6 right-0 w-[48%] rounded-3xl shadow-2xl rotate-2 object-cover h-[46%] card-lift"
           />
           <img
-            src="/src/images/hero/catering-spread.jpg"
+            src="/images/hero/catering-spread.jpg"
             alt="Funky B&T catering spread with jollof rice and grilled meat in chafing dishes"
             className="absolute bottom-16 left-0 w-[52%] rounded-3xl shadow-2xl rotate-1 object-cover h-[42%] card-lift"
           />
           <img
-            src="/src/images/hero/small-chops-cups.jpg"
+            src="/images/hero/small-chops-cups.jpg"
             alt="Funky B&T small chops served in individual cups for a party"
             className="absolute bottom-0 right-2 w-[46%] rounded-3xl shadow-2xl -rotate-3 object-cover h-[38%] card-lift"
           />
