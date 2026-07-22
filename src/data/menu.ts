@@ -20,7 +20,7 @@ export const menuItems: MenuItem[] = [
     price: 2000,
     description: "Soft, golden, lightly sweetened fried dough balls.",
     spiceLevel: 0,
-    image: "/src/images/hero/small-chops-cups.jpg",
+    image: "/images/hero/small-chops-cups.jpg",
   },
   {
     id: "spring-rolls",
