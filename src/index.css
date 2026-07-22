@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #f2a93b;
+  color: #0f0d0b;
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-body tracking-[0.22em] uppercase text-[0.7rem] font-bold text-cta;
+  }
+
+  .btn-cta {
+    @apply bg-cta text-white font-bold rounded-full shadow-cta transition-all duration-200;
+  }
+  .btn-cta:hover {
+    @apply -translate-y-0.5 shadow-lift;
+    background-color: #c0431a;
+  }
+
+  .btn-outline {
+    @apply border-[1.5px] border-heading text-heading rounded-full font-bold transition-all duration-200;
+  }
+  .btn-outline:hover {
+    @apply bg-heading text-white;
+  }
+
+  .card-lift {
+    @apply transition-all duration-300;
+  }
+  .card-lift:hover {
+    @apply -translate-y-2 shadow-lift;
+  }
+
+  .glass-nav {
+    background: rgba(245, 239, 230, 0.72);
+    backdrop-filter: blur(14px) saturate(160%);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    border: 1px solid rgba(26, 26, 26, 0.08);
+  }
+
+  .chip {
+    @apply text-[0.65rem] tracking-[0.08em] uppercase font-bold;
+  }
+
+  .masonry {
+    column-fill: balance;
+  }
+  .masonry-item {
+    break-inside: avoid;
+  }
+
+  .num-bg {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 9rem;
+    line-height: 1;
+    color: rgba(26, 26, 26, 0.05);
+    position: absolute;
+    font-weight: 700;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f2a93b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
